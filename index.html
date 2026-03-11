@@ -245,7 +245,7 @@
 
     <main class="card" id="quizCard">
         <header class="card-header">
-            <h1>hola mi hormiguita culona</h1>
+            <h1>Hola mi hormiguita culona</h1>
             <div class="progress-bar">
                 <div class="progress-fill" id="progressBar"></div>
             </div>
@@ -401,13 +401,13 @@
 
         // Generar enlace dinámico
         function generateWhatsAppLink() {
-            let message = `¡HolaGGG! Soy ${girlName} y acabo de terminar JIJIJIJI. 💕\n\nAquí están mis respuestas:\n\n`;
+            let message = `¡HolaGGG! acabo de terminar JIJIJIJI. 💕\n\nAquí están mis respuestas obligadas jijijiji:\n\n`;
             
             userAnswers.forEach((ans, index) => {
                 message += `${index + 1}. ${ans.question}\n   Mi respuesta: ${ans.answer}\n\n`;
             });
 
-            message += "¡Te quiero mucho! 😘";
+            message += "¡creo que si te quiero! 😘";
 
             // Cambiamos wa.me por api.whatsapp para mayor compatibilidad
     const encodedMessage = encodeURIComponent(message);
